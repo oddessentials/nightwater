@@ -106,7 +106,7 @@ export default {
       return named(q, ANGLES, d < 90 ? "acute" : d === 90 ? "right" : "obtuse");
     }
     const [, x, , y, z] = read(
-      /^A triangle has sides (\d+) (cm|m), (\d+) \2 and (\d+) \2\. Which name fits it\?$/,
+      /^A triangle has sides (\d+) (cm|m), (\d+) \2 and (\d+) \2\. Which is the most specific name\?$/,
       q.prompt,
     );
     const [a, b, c] = [x, y, z].map(Number);

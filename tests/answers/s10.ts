@@ -67,7 +67,7 @@ const STORIES = [
   },
   {
     pattern:
-      /^A submarine is at (?<start>\S+) m\. It (?<steps>.+)\. What is the depth now\?$/,
+      /^A submarine is at (?<start>\S+) m\. It (?<steps>.+)\. What is the elevation relative to sea level now\?$/,
     moves: { rises: 1, dives: -1 } as Record<string, number>,
     step: /^(\d+) m$/,
     unit: /^(\S+) m$/,

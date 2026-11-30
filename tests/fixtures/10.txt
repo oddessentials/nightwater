@@ -28,7 +28,7 @@
 3. Q: What is |−14| − |6|? | Choices: 8, −20, 20 | Correct: 8 | Why: The bars make it 14 − 6 = 8; |−14 − 6| would be 20, which is a different question.
 ## L8
 1. Q: The temperature is −8 °C. It rises 5°, then drops 9°. What is the temperature now? | Choices: −12 °C, 6 °C, −3 °C | Correct: −12 °C | Why: −8 up 5 is −3, and 9 down from there is −12; the drop is a drop, not another rise.
-2. Q: A submarine is at −21 m. It rises 10 m, then rises 2 m, then dives 7 m. What is the depth now? | Choices: −16 m, −40 m, −2 m | Correct: −16 m | Why: 12 m up brings it to −9 m, then 7 m down again: −16 m.
+2. Q: A submarine is at −21 m. It rises 10 m, then rises 2 m, then dives 7 m. What is the elevation relative to sea level now? | Choices: −16 m, −40 m, −2 m | Correct: −16 m | Why: 12 m up brings it to −9 m, then 7 m down again: −16 m.
 3. Q: Eli's balance is −$23. Eli spends $27, then pays in $25, then pays in $9. What is the balance now? | Choices: −$16, $38, −$34 | Correct: −$16 | Why: −23 − 27 = −50, then +25 and +9 bring it back up to −16 — spending is not paying in.
 ## L9
 1. Q: Which brackets make 2 + 3 × 4 − 5 equal 15? | Choices: (2 + 3) × 4 − 5, 2 + (3 × 4) − 5, 2 + 3 × (4 − 5) | Correct: (2 + 3) × 4 − 5 | Why: 5 × 4 = 20, less 5, is 15 — without brackets it would be 2 + 12 − 5 = 9.

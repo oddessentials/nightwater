@@ -1,6 +1,6 @@
 ## L1
 1. Q: A polygon has 9 sides. What is it called? | Choices: nonagon, octagon, decagon | Correct: nonagon | Why: Nine sides is a nonagon — an octagon has eight and a decagon ten.
-2. Q: A triangle has sides 3 cm, 3 cm and 4 cm. Which name fits it? | Choices: scalene, equilateral, isosceles | Correct: isosceles | Why: Exactly two sides match, which is isosceles; all three would have to match for equilateral.
+2. Q: A triangle has sides 3 cm, 3 cm and 4 cm. Which is the most specific name? | Choices: scalene, equilateral, isosceles | Correct: isosceles | Why: Exactly two sides match, which is isosceles; all three would have to match for equilateral.
 3. Q: An angle measures 90°. Which name fits it? | Choices: acute, obtuse, right | Correct: right | Why: Exactly 90° is a right angle — acute is under it and obtuse over it.
 ## L2
 1. Q: A rectangle is 13 cm long and 5 cm wide. What is its perimeter? | Choices: 18 cm, 65 cm, 36 cm | Correct: 36 cm | Why: The way round is 13 + 5 + 13 + 5 = 36; 65 is the area and 18 counts each side only once.

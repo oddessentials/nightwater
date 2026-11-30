@@ -85,21 +85,24 @@ export default {
     {
       level: 1,
       vars: { form: "T", case: "equilateral", unit: "m", e: 7 },
-      prompt: "A triangle has sides 7 m, 7 m and 7 m. Which name fits it?",
+      prompt:
+        "A triangle has sides 7 m, 7 m and 7 m. Which is the most specific name?",
       choices: ["scalene", "isosceles", "equilateral"],
       correct: "equilateral",
     },
     {
       level: 1,
       vars: { form: "T", case: "scalene", unit: "cm", x: 7, y: 4, z: 5 },
-      prompt: "A triangle has sides 4 cm, 5 cm and 7 cm. Which name fits it?",
+      prompt:
+        "A triangle has sides 4 cm, 5 cm and 7 cm. Which is the most specific name?",
       choices: ["scalene", "isosceles", "equilateral"],
       correct: "scalene",
     },
     {
       level: 1,
       vars: { form: "T", case: "isosceles", unit: "m", e: 6, f: 2 },
-      prompt: "A triangle has sides 2 m, 6 m and 6 m. Which name fits it?",
+      prompt:
+        "A triangle has sides 2 m, 6 m and 6 m. Which is the most specific name?",
       choices: ["scalene", "isosceles", "equilateral"],
       correct: "isosceles",
     },
