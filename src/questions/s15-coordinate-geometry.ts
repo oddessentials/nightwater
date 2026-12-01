@@ -422,6 +422,7 @@ export const levels: Level[] = [
           const B = form === "par" ? m.inv() : m.neg();
           return {
             given: equation(m, q(c)),
+            coincident: form === "par" && m.mul(p).add(c).eq(y0),
             through: at(p, y0),
             lines: [A, ...orbit(A, B, option)].map((s): Line => [
               s,
@@ -429,7 +430,7 @@ export const levels: Level[] = [
             ]),
           };
         },
-        ({ lines }) => unfit(lines),
+        ({ lines, coincident }) => coincident || unfit(lines),
       );
       const [answer, d1, d2] = lines.map(line);
       return {

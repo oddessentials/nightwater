@@ -115,7 +115,7 @@ export function transversal(
     throw new RangeError(
       `transversal needs 0 < phi < 180, phi != 90 (got ${phi})`,
     );
-  const gap = Math.min(110, 200 * Math.abs(Math.tan(phi * DEG)));
+  const gap = Math.min(110, 140 * Math.abs(Math.tan(phi * DEG)));
   const run = gap / Math.tan(phi * DEG);
   const top = [cx + run / 2, cy - gap / 2];
   const bottom = [cx - run / 2, cy + gap / 2];
@@ -182,12 +182,16 @@ export function transversal(
         yield box(ox + hx * (s + hw), oy + vy * 13, label);
       for (let r = ARC + 12; r <= 64; r++)
         yield box(ox + (r * (hx + tx)) / n, oy + (r * ty) / n, label);
-      for (let s = 4; s <= 60; s++)
-        yield box(ox + hx * (s + hw), oy - vy * 13, label);
+      for (let s = 43; s <= 120; s++)
+        yield box(ox + hx * (s + hw), oy + vy * 13, label);
     };
     let spot: Box | undefined;
     for (const candidate of candidates())
-      if (clear(candidate)) {
+      if (
+        clear(candidate) &&
+        (candidate.y - oy) * vy > 0 &&
+        across(candidate.x, candidate.y) * hx * uy > 0
+      ) {
         spot = candidate;
         break;
       }

@@ -190,7 +190,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 2, v: "B", s: -12, m1: -6, m2: 10 },
       prompt:
-        "A submarine is at −12 m. It dives 6 m, then rises 10 m. What is the depth now?",
+        "A submarine is at −12 m. It dives 6 m, then rises 10 m. What is the elevation relative to sea level now?",
       choices: ["−8 m", "−28 m", "−18 m"],
       correct: "−8 m",
     },
@@ -222,7 +222,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 3, v: "B", s: -10, m1: 10, m2: -25, m3: 5 },
       prompt:
-        "A submarine is at −10 m. It rises 10 m, then dives 25 m, then rises 5 m. What is the depth now?",
+        "A submarine is at −10 m. It rises 10 m, then dives 25 m, then rises 5 m. What is the elevation relative to sea level now?",
       choices: ["−20 m", "−50 m", "−30 m"],
       correct: "−20 m",
     },
@@ -230,7 +230,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 2, v: "A", s: -16, m1: -6, m2: 21 },
       prompt:
-        "A submarine is at −16 m. It dives 6 m, then rises 21 m. What is the depth now?",
+        "A submarine is at −16 m. It dives 6 m, then rises 21 m. What is the elevation relative to sea level now?",
       choices: ["−1 m", "−43 m", "−22 m"],
       correct: "−1 m",
     },
@@ -246,7 +246,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 3, v: "A", s: -30, m1: 10, m2: -6, m3: 4 },
       prompt:
-        "A submarine is at −30 m. It rises 10 m, then dives 6 m, then rises 4 m. What is the depth now?",
+        "A submarine is at −30 m. It rises 10 m, then dives 6 m, then rises 4 m. What is the elevation relative to sea level now?",
       choices: ["−22 m", "−10 m", "−30 m"],
       correct: "−22 m",
     },
@@ -254,7 +254,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 3, v: "A", s: -10, m1: 8, m2: -6, m3: 4 },
       prompt:
-        "A submarine is at −10 m. It rises 8 m, then dives 6 m, then rises 4 m. What is the depth now?",
+        "A submarine is at −10 m. It rises 8 m, then dives 6 m, then rises 4 m. What is the elevation relative to sea level now?",
       choices: ["−4 m", "−20 m", "−12 m"],
       correct: "−4 m",
     },
@@ -262,7 +262,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 2, v: "B", s: -8, m1: 4, m2: -5 },
       prompt:
-        "A submarine is at −8 m. It rises 4 m, then dives 5 m. What is the depth now?",
+        "A submarine is at −8 m. It rises 4 m, then dives 5 m. What is the elevation relative to sea level now?",
       choices: ["−9 m", "−17 m", "−4 m"],
       correct: "−9 m",
     },
@@ -270,7 +270,7 @@ export default {
       level: 8,
       vars: { ctx: "sub", k: 2, v: "A", s: -10, m1: 8, m2: -4 },
       prompt:
-        "A submarine is at −10 m. It rises 8 m, then dives 4 m. What is the depth now?",
+        "A submarine is at −10 m. It rises 8 m, then dives 4 m. What is the elevation relative to sea level now?",
       choices: ["−6 m", "−22 m", "−2 m"],
       correct: "−6 m",
     },

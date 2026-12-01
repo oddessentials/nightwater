@@ -19,9 +19,9 @@
 2. Q: Which is divisible by 4? | Choices: 22,696, 57,226, 82,598 | Correct: 22,696 | Why: The last two digits, 96, make a multiple of 4 — being even is not enough, and ending in 8 proves nothing.
 3. Q: Which is divisible by 9? | Choices: 2,169, 5,406, 1,520 | Correct: 2,169 | Why: 2 + 1 + 6 + 9 = 18, a multiple of 9; 5406's digits add to 15, a multiple of 3 but not of 9.
 ## L6
-1. Q: What is the smallest number that is a multiple of both 6 and 8? | Choices: 24, 48, 16 | Correct: 24 | Why: 6 and 8 both divide 24; 16 is a multiple of 8 only, and 6 × 8 = 48 goes twice as far as needed.
-2. Q: What is the smallest number that is a multiple of both 4 and 5? | Choices: 20, 40, 25 | Correct: 20 | Why: 4 and 5 share no factor, so 4 × 5 = 20 is already the first number both reach.
-3. Q: What is the smallest number that is a multiple of both 9 and 12? | Choices: 36, 108, 48 | Correct: 36 | Why: 9 and 12 share a factor of 3, so the answer is 9 × 12 ÷ 3 = 36, not 108.
+1. Q: What is the smallest positive number that is a multiple of both 6 and 8? | Choices: 24, 48, 16 | Correct: 24 | Why: 6 and 8 both divide 24; 16 is a multiple of 8 only, and 6 × 8 = 48 goes twice as far as needed.
+2. Q: What is the smallest positive number that is a multiple of both 4 and 5? | Choices: 20, 40, 25 | Correct: 20 | Why: 4 and 5 share no factor, so 4 × 5 = 20 is already the first number both reach.
+3. Q: What is the smallest positive number that is a multiple of both 9 and 12? | Choices: 36, 108, 48 | Correct: 36 | Why: 9 and 12 share a factor of 3, so the answer is 9 × 12 ÷ 3 = 36, not 108.
 ## L7
 1. Q: What is the greatest common factor of 48 and 60? | Choices: 12, 6, 2 | Correct: 12 | Why: 2 and 6 divide both numbers, but 12 is the largest that does.
 2. Q: What is the greatest common factor of 30 and 75? | Choices: 15, 30, 150 | Correct: 15 | Why: 30 does not divide 75, and 150 is what both numbers go into, not what goes into both.

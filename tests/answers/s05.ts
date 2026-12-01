@@ -83,7 +83,7 @@ export default {
   },
   6: (q) => {
     const [a, b] = read(
-      /^What is the smallest number that is a multiple of both (\d+) and (\d+)\?$/,
+      /^What is the smallest positive number that is a multiple of both (\d+) and (\d+)\?$/,
       q,
     );
     return equalTo(firstCommonMultiple(a, b), q);

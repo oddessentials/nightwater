@@ -164,13 +164,17 @@ export default {
       /^Which line is (parallel|perpendicular) to y = (.+) and passes through (\(.+\))\?$/,
       q,
     );
-    const m = slopeOf(curve(given));
+    const original = curve(given);
+    const m = slopeOf(original);
     const [x0, y0] = point(through);
     if (!q.choices.every((c) => close(line(c)(x0), y0)))
       throw new Error("a choice misses the given point");
     return only(q.choices, (c) => {
-      const s = slopeOf(line(c));
-      return relation === "parallel" ? close(s, m) : close(s * m, -1);
+      const candidate = line(c);
+      const s = slopeOf(candidate);
+      return relation === "parallel"
+        ? close(s, m) && !close(candidate(0), original(0))
+        : close(s * m, -1);
     });
   },
 } satisfies Checks;

@@ -184,7 +184,7 @@ export const levels: Level[] = [
       const s = r.sign("s");
       const L = lcm(a, b);
       return {
-        prompt: `What is the smallest number that is a multiple of both ${a} and ${b}?`,
+        prompt: `What is the smallest positive number that is a multiple of both ${a} and ${b}?`,
         answer: whole(L),
         wrong: [whole(gcd(a, b) === 1 ? 2 * L : a * b), whole(L + s * b)],
       };

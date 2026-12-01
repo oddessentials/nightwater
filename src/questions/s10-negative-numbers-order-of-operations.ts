@@ -57,7 +57,7 @@ const STORIES: Record<string, Story> = {
     rise: "rises",
     fall: "dives",
     step: (m) => `${m} m`,
-    asked: "depth",
+    asked: "elevation relative to sea level",
     shown: (v) => `${int(v)} m`,
     ceiling: 0,
     sealed: true,

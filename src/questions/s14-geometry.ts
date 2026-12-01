@@ -212,7 +212,7 @@ export const levels: Level[] = [
       }
       const [x, y, z] = [...sides].sort((a, b) => a - b);
       return named(
-        `A triangle has sides ${x} ${unit}, ${y} ${unit} and ${z} ${unit}. Which name fits it?`,
+        `A triangle has sides ${x} ${unit}, ${y} ${unit} and ${z} ${unit}. Which is the most specific name?`,
         kind,
         TRIANGLES,
       );
@@ -386,7 +386,7 @@ export const levels: Level[] = [
         [b, 180 - b, Math.abs(90 - d)],
         degrees,
         transversal(corner === "UR" || corner === "LL" ? d : 180 - d, [
-          [line, corner, `a = ${d}°`],
+          [line, corner, "a"],
           [across, facing, "b"],
         ]),
       );
